@@ -112,6 +112,7 @@ export function cacheControlFor(pathname, status) {
 
 import { contact } from './backend/contact.mjs';
 import { auth } from './backend/auth.mjs';
+import { handleEvents } from './backend/events.mjs';
 
 const authRoutes = new Set(['/api/auth/config', '/api/auth/google/start', '/api/auth/google/callback', '/api/auth/me', '/api/auth/logout']);
 
@@ -120,7 +121,8 @@ export default {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const path = new URL(request.url).pathname;
-    const response = path === '/api/_site/contact' ? await contact(request, env)
+    const response = path === '/api/_site/events' ? await handleEvents(request, env)
+      : path === '/api/_site/contact' ? await contact(request, env)
       : authRoutes.has(path) ? await auth(request, env, path)
       : await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);

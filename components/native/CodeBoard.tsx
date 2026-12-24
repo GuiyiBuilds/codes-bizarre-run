@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import data, { type DatasetRecord } from "@/lib/datasets/redeem-codes";
+import { reportCodeCopy, reportCodeListUse } from "@/lib/site-events";
 import type { UiStrings } from "@/lib/ui-strings";
 
 type Status = "working" | "unconfirmed" | "expired";
@@ -48,10 +49,20 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
     if (!q) return true;
     return `${row.code} ${row.rewards} ${row.statusLabel}`.toLowerCase().includes(q);
   });
+  const initialList = useRef(true);
+
+  useEffect(() => {
+    if (initialList.current) {
+      initialList.current = false;
+      return;
+    }
+    reportCodeListUse(shown.length);
+  }, [q, status, shown.length]);
 
   async function copyCode(code: string) {
     try {
       await navigator.clipboard.writeText(code);
+      reportCodeCopy(code);
       setCopied(code);
       setCopyNote(`${ui.copied}: ${code}`);
     } catch {
