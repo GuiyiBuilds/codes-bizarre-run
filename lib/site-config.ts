@@ -147,6 +147,13 @@ export type SiteConfig = {
    * single-language site with no alternate markup at all. */
   locales?: SiteLocale[];
   routes: Route[];
+  analyticsTags?: {
+    ga4?: string;
+    gtm?: string;
+    clarity?: string;
+    cloudflare?: string;
+    plausible?: { src?: string; domain?: string };
+  };
   nav: { label: string; href: string }[];
   /** Real parent → children dropdowns. Never a More dump. */
   navGroups?: { label: string; items: { label: string; href: string }[] }[];

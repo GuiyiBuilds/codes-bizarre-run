@@ -1,7 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import data, { type DatasetRecord } from "@/lib/datasets/redeem-codes";
+import { track } from "@/lib/shipsite-events";
 import type { UiStrings } from "@/lib/ui-strings";
 
 type Status = "working" | "unconfirmed" | "expired";
@@ -48,10 +49,18 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
     if (!q) return true;
     return `${row.code} ${row.rewards} ${row.statusLabel}`.toLowerCase().includes(q);
   });
+  const listUsed = useRef(false);
+
+  function noteListUse(operation: "search" | "filter") {
+    if (listUsed.current) return;
+    listUsed.current = true;
+    track("code_list_use", { operation });
+  }
 
   async function copyCode(code: string) {
     try {
       await navigator.clipboard.writeText(code);
+      track("code_copy", { outcome: "success" });
       setCopied(code);
       setCopyNote(`${ui.copied}: ${code}`);
     } catch {
@@ -84,7 +93,10 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
             value={query}
             placeholder={ui.searchPlaceholder}
             autoComplete="off"
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => {
+              noteListUse("search");
+              setQuery(event.target.value);
+            }}
           />
         </label>
         <label className="status-pick" htmlFor="code-status">
@@ -93,7 +105,10 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
             id="code-status"
             name="status"
             value={status}
-            onChange={(event) => setStatus(event.target.value as Filter)}
+            onChange={(event) => {
+              noteListUse("filter");
+              setStatus(event.target.value as Filter);
+            }}
           >
             <option value="all">{ui.filterAll}</option>
             <option value="working">{ui.filterActive}</option>
