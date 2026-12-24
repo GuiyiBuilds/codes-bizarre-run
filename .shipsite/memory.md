@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2026-12-10 · Maker chose build: Hand off run_7829d72a-580 / ver_7829d72a-580 to the platform build maintainers under #5248 (rollout #5254). Capture the full formal check 2 diagnostic and compa — why: PRD lines 21, 43, 59–65 and 68 explicitly preserve optional Google sign-in and approve three exact hosts while keeping requiresAuth false for anonymous access. Both engineers independently reproduced the formal rejection despite passing loc (from run_7829d72a-580)
 - 2026-12-09 · Maker chose build: Repair the platform-owned handoff that freezes and supplies the backend contract to the formal check_backend run. Trace the approved PRD backend.external_hosts — why: The prior PRD decision landed: prd.md lines 15, 56 and 67 preserve the existing OAuth behavior and declare all three hosts, while the separately frozen backend-contract.md line 122 still has external_hosts: []. Both engineers report that fo (from run_e2229cd0-9ef)
 
 ## Open issues

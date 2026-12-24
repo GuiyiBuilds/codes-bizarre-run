@@ -54,11 +54,11 @@ export async function auth(req,env,path){
     if(!row) return fail(400,'invalid_oauth_state');
     const code=url.searchParams.get('code');
     if(!code||url.searchParams.has('error')) return fail(502,'google_sign_in_failed');
-    const exchange=await fetch('https://oauth2.googleapis.com/token',{method:'POST',redirect:'error',signal:AbortSignal.timeout(8000),body:new URLSearchParams({code,client_id:env.GOOGLE_CLIENT_ID,client_secret:env.GOOGLE_CLIENT_SECRET,redirect_uri:redirectUri,grant_type:'authorization_code',code_verifier:row.code_verifier})});
+    const exchange=await fetch('https://oauth2.googleapis.com/token',{method:'POST',redirect:'manual',signal:AbortSignal.timeout(8000),body:new URLSearchParams({code,client_id:env.GOOGLE_CLIENT_ID,client_secret:env.GOOGLE_CLIENT_SECRET,redirect_uri:redirectUri,grant_type:'authorization_code',code_verifier:row.code_verifier})});
     if(!exchange.ok) return fail(502,'google_sign_in_failed');
     const {access_token}=await exchange.json();
     if(typeof access_token!=='string'||!access_token) return fail(502,'google_sign_in_failed');
-    const identity=await fetch('https://openidconnect.googleapis.com/v1/userinfo',{redirect:'error',signal:AbortSignal.timeout(8000),headers:{Authorization:`Bearer ${access_token}`}});
+    const identity=await fetch('https://openidconnect.googleapis.com/v1/userinfo',{redirect:'manual',signal:AbortSignal.timeout(8000),headers:{Authorization:`Bearer ${access_token}`}});
     if(!identity.ok) return fail(502,'google_sign_in_failed');
     const {sub}=await identity.json();
     if(typeof sub!=='string'||!sub) return fail(502,'google_sign_in_failed');
