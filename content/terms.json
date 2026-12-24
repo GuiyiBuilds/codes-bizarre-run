@@ -1,0 +1,97 @@
+{
+  "title": "Codes Bizarre Run: Terms of Use",
+  "description": "Rules for using the Codes Bizarre Run code list, including no affiliation with the game and no promise that a reported code still grants.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover how you may use the code list on this site. They do not bind the game; data handling is in the [privacy policy](/privacy/).",
+  "ctas": [
+    {
+      "label": "Open the code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "not-the-games-site",
+      "title": "Not the game's site",
+      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox or with the people who make A Bizarre Run.",
+      "items": [
+        {
+          "title": "Why the name appears",
+          "body": "The game's name is used so a searcher can match a code to this game and no other."
+        },
+        {
+          "title": "Your own redeem",
+          "body": "You redeem under the game's rules, on your own account, without handing that login to this site."
+        }
+      ]
+    },
+    {
+      "id": "codes-can-fail",
+      "title": "Codes can fail",
+      "body": "A code row is a dated public report. If the game later refuses the code, this site does not owe the reward that report named.",
+      "items": [
+        {
+          "title": "The remedy",
+          "body": "Send a wrong row through the [contact form](/contact/). The remedy is an updated row, not a reward paid by this site."
+        },
+        {
+          "title": "Other players",
+          "body": "Do not send someone else's game password, and do not use the list to break the game's rules."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/terms/#webpage",
+        "url": "https://site.example/terms/",
+        "name": "Terms of Use",
+        "description": "Rules for using the Codes Bizarre Run code list, including no affiliation with the game and no promise that a reported code still grants.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://site.example/terms/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/terms/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Terms of Use",
+            "item": "https://site.example/terms/"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

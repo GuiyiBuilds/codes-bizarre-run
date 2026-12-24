@@ -1,0 +1,105 @@
+{
+  "title": "Codes Bizarre Run: Contact the Owner",
+  "description": "Send a note through the form on this page about a wrong code row, a missing code, or a deletion request, and see what to include.",
+  "h1": "Contact the Owner",
+  "heroText": "Write through the form on this page. Put the kind of note in the first line so it can be acted on.",
+  "ctas": [
+    {
+      "label": "Check the code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write",
+      "body": "Three kinds of notes can be acted on. Each kind needs the details under its name, in the message itself.",
+      "items": [
+        {
+          "title": "A row that looks wrong",
+          "body": "Include the code, the status you saw, the reward you expected, and the date you tried it in the game."
+        },
+        {
+          "title": "A missing code or column",
+          "body": "Include the exact string, or the column you expected, and where you saw it. A guess is not enough to add a row."
+        },
+        {
+          "title": "Privacy or deletion",
+          "body": "Name the earlier note and what you want removed. What a kept note contains is explained in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "what-this-page-cannot-fix",
+      "title": "What this page cannot fix",
+      "body": "Codes Bizarre Run is an independent site run by its owner. This form reaches that owner and does not change the game.",
+      "items": [
+        {
+          "title": "Redeem inside the game",
+          "body": "The form cannot press redeem for you. Use [how to redeem a code](/how-to-redeem/) in the game client."
+        },
+        {
+          "title": "Roblox account trouble",
+          "body": "Password resets, bans, and charges billed by Roblox are outside this form."
+        },
+        {
+          "title": "A plan or a receipt",
+          "body": "This site does not sell a plan, so there is no receipt or charge to look up."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": "https://site.example/contact/#webpage",
+        "url": "https://site.example/contact/",
+        "name": "Contact the Owner",
+        "description": "Send a note through the form on this page about a wrong code row, a missing code, or a deletion request, and see what to include.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://site.example/contact/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/contact/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://site.example/contact/"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

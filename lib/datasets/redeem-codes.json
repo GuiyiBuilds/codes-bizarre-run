@@ -1,0 +1,348 @@
+{
+ "collection": "redeem-codes",
+ "observedAt": "2026-12-10T02:54:18.341Z",
+ "recordCount": 25,
+ "records": [
+  {
+   "name": "UPDATE4",
+   "fields": {
+    "status": "Active",
+    "rewards": "1 Arrow, 2 Roka and 3K Cash",
+    "independent-sources-agree": "2",
+    "roblox-den-report": "works December 9, 2026",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "eurogamer-report": "works December 5, 2026, over 3 days ago, not counted"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "400KLIKES",
+   "fields": {
+    "status": "Active",
+    "rewards": "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow and 3K Cash",
+    "independent-sources-agree": "2",
+    "roblox-den-report": "works December 9, 2026",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "eurogamer-report": "works December 5, 2026, over 3 days ago, not counted"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "MIDWEEKUPDATE",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Arrows, 3 Rokakaka Fruits and 4K Cash",
+    "consensus": "1 source says it works, 1 says expired",
+    "roblox-den-report": "to check December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "bloxodes-report": "works December 9, 2026",
+    "eurogamer-report": "expired December 5, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "EYEQUESTFIX",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Shiny Arrows, 5 Arrows and 5 Rokakaka Fruits",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "UPDATE3",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Shiny Arrow, 2 Arrows, 3 Rokakaka Fruits and 4K Cash",
+    "consensus": "1 source says it works, 1 says expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "works November 29, 2026, over 3 days ago, not counted",
+    "pocket-tactics-report": "works December 1, 2026, over 3 days ago, not counted",
+    "pcgamesn-report": "works December 1, 2026, over 3 days ago, not counted"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "100KINTERESTED",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Stand Arrows and 2 Rokakaka Fruits",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "ign-report": "expired November 29, 2026",
+    "roblox-den-report": "to check December 9, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "STAGE3FIX",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Stand Arrows and 2 Rokakaka Fruits",
+    "reward-note": "Eurogamer, PCGamesN and Pocket Tactics list generic rewards",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "350KLIKES",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Stand Arrows and 2 Rokakaka Fruits",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "QOLUPD",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Shiny Arrow and 1 Rokakaka Fruit",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "10MINDELAY",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2,000 Cash",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "300KLIKES",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Shiny Arrow and Cash",
+    "alternate-reward": "Roblox Den lists 7,000 Cash",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "250KLIKES",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "2 Stand Arrows and 2 Rokakaka Fruits",
+    "consensus": "2 sources say it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "works December 9, 2026",
+    "pocket-tactics-report": "expired November 22, 2026",
+    "pcgamesn-report": "expired November 22, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "SHUTDOWNSORRY2",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "SHUTDOWNSORRY",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+    "alternate-reward": "Roblox Den lists 1 Arrow and 1 Rokakaka",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "SCARYMONSTERS",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+    "alternate-reward": "Roblox Den omits the Spin Ticket",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "WIRED",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+    "alternate-reward": "Roblox Den omits the Spin Ticket",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "200KLIKES",
+   "fields": {
+    "status": "Disputed",
+    "rewards": "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+    "alternate-reward": "Roblox Den lists 1 Spin",
+    "consensus": "1 source says it works, 2 say expired",
+    "bloxodes-report": "works December 9, 2026",
+    "beebom-report": "works December 5, 2026, over 3 days ago, not counted",
+    "roblox-den-report": "to check December 9, 2026",
+    "pocket-tactics-report": "expired December 1, 2026",
+    "pcgamesn-report": "expired December 1, 2026",
+    "eurogamer-report": "expired December 5, 2026",
+    "ign-report": "expired November 29, 2026"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "SUPPLYPACKAGE",
+   "fields": {
+    "status": "Disputed"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "bloxodes",
+   "fields": {
+    "says-it-works": "says it works",
+    "december-9-2026": "December 9, 2026",
+    "lists-it-as-to-check": "says it works"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "Beebom",
+   "fields": {
+    "says-it-works": "said it works (over 3 days ago, not counted)",
+    "december-9-2026": "December 5, 2026",
+    "lists-it-as-to-check": "said it works (over 3 days ago, not counted)",
+    "says-it-expired": "says it expired"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "Eurogamer",
+   "fields": {
+    "says-it-works": "said it works (over 3 days ago, not counted)",
+    "december-9-2026": "December 5, 2026",
+    "lists-it-as-to-check": "says it expired",
+    "says-it-expired": "says it expired"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "Roblox Den",
+   "fields": {
+    "says-it-works": "lists it as 'to check'",
+    "december-9-2026": "December 9, 2026",
+    "says-it-expired": "lists it as 'to check'"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "IGN",
+   "fields": {
+    "says-it-works": "says it expired",
+    "december-9-2026": "November 29, 2026",
+    "says-it-expired": "says it expired"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "Pocket Tactics",
+   "fields": {
+    "says-it-works": "says it expired",
+    "december-9-2026": "December 1, 2026",
+    "says-it-expired": "says it expired"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  },
+  {
+   "name": "PCGamesN",
+   "fields": {
+    "says-it-works": "says it expired",
+    "december-9-2026": "December 1, 2026",
+    "says-it-expired": "says it expired"
+   },
+   "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+  }
+ ]
+}

@@ -1,0 +1,1584 @@
+{
+  "title": "Codes Bizarre Run",
+  "description": "Find reported A Bizarre Run codes, compare rewards and check dates, and learn how to redeem codes in Roblox.",
+  "brandName": "Codes Bizarre Run",
+  "domain": "codes-bizarre-run.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Codes Bizarre Run: Free A Bizarre Run Code List",
+    "description": "Codes Bizarre Run is a free list of Roblox codes. Compare reported rewards, check which codes are disputed, and pick one to try in the game.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Codes",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e5f0ea1b7dae903888fd42e6ea3282f7b767a8573718950572bffa881e5314e4",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:559a2dd2302c583021c41d2233d9b2ccf9743e1fbc4d44f2715507930072d07b",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/how-to-redeem/",
+    "contentKey": "how-to-redeem",
+    "title": "Codes Bizarre Run: How to Redeem A Bizarre Run Codes",
+    "description": "See how to redeem A Bizarre Run codes in Roblox, find the Codes button after the tutorial, and check the result in-game.",
+    "index": true,
+    "canonical": "/how-to-redeem/",
+    "navLabel": "How to Redeem",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/how-to-redeem/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b7575f1e30212b22aea49e4600f39f69d5687d3437dbd1112c8ec06b0bad984e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:fbf94feb9dd611e59a2daaa409fe3d96ab545506cd91191bacb6d8e1727d8400",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Codes Bizarre Run: About This List",
+    "description": "How Codes Bizarre Run keeps its A Bizarre Run code list, what the list leaves out, and who runs this independent site.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a4495abd058c63a4e5e0f6c2030f5b343d11a152508520787ad72160a90e3436",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:77b6e1c45185a48d8245da6fe8e72acca70225f1c0da0878c83c3b13ed26804d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Codes Bizarre Run: Privacy Policy",
+    "description": "What Codes Bizarre Run keeps when you use the contact form, how that note is used, and what this privacy policy does not cover.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy and Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:43ce51d55f705bc8c1d773db2d91f54e08d0775fe0e90d7fd306434594a71431",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Codes Bizarre Run: Contact the Owner",
+    "description": "Send a note through the form on this page about a wrong code row, a missing code, or a deletion request, and see what to include.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Codes Bizarre Run: Contact the Owner",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "8db05abad0bd4553e81d5c8041c80914bb0771084ade209049a6554f94d37c02",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:c1919deedf668b809c02993bd2ca82649a2c9c55153d242268e7f00e9ce0733d",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Codes Bizarre Run: Terms of Use",
+    "description": "Rules for using the Codes Bizarre Run code list, including no affiliation with the game and no promise that a reported code still grants.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Codes Bizarre Run: Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:4185081bfda152ba9724755b3353d6094bfa3feeeb72dfc262d747b93d066206",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Codes Bizarre Run: Cookie Notice",
+    "description": "Cookies Codes Bizarre Run may set for the code list and the contact form, and what you can still do if your browser blocks them.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Codes Bizarre Run: Cookie Notice",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c0d062fa78e68009639477e368d5a9162789d1f8f420ca9167818f0fd3c03748",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  }
+],
+  "nav": [
+  {
+    "label": "Codes",
+    "href": "/"
+  },
+  {
+    "label": "How to Redeem",
+    "href": "/how-to-redeem/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#14110e",
+  "surface": "#241c16",
+  "text": "#f4efe6",
+  "accent": "#e2b657",
+  "font": "Source Sans 3, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "Ticket board: the code tool is the page, reading sections si",
+  "navigationModel": "One header row, links grouped, footer holds the rest.",
+  "heroComposition": "Headline and one sentence on the left, the live ticket on th",
+  "radiusFamily": "Ticket corners, slightly cut on the stub edge",
+  "buttonGeometry": "Flat filled rectangle, 44px tall, gold fill, ink label, hove",
+  "surfaceTreatment": "One tone step up from the night ground, no outline boxes",
+  "backgroundTexture": "None",
+  "dataDisplay": "Priority codes as ticket stubs; the long list as labelled ro",
+  "iconLanguage": "One gold arrow notch, used as the mark and as the ticket tea",
+  "sectionSequence": [
+    "ticket",
+    "verification",
+    "reward-choice",
+    "redeem-shortcut",
+    "return"
+  ],
+  "density": "compact",
+  "motion": "subtle",
+  "motionMotifs": [
+    "The copied ticket stub flips its word to Copied and rests th"
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 68,
+  "maxWidth": 1120,
+  "colors": {
+    "background": "#14110e",
+    "surface": "#241c16",
+    "text": "#f4efe6",
+    "accent": "#e2b657",
+    "secondary": "#d4537e",
+    "gradient": {
+      "angle": 195,
+      "from": "#2d2517",
+      "to": "#524324"
+    },
+    "font": "Source Sans 3, sans-serif",
+    "headingFont": "Fraunces, Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "ticket headline",
+    "tool": "two priority tickets"
+  },
+  "aestheticDirection": "night race ticket",
+  "customDialect": {
+    "space": {
+      "related": 0.85,
+      "group": 1.1,
+      "section": 1.3
+    },
+    "displayFloorBoost": 1.15,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.8,
+      "ease": "cubic-bezier(0.2,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Try UPDATE4 first.",
+    "lede": "Two reported-active codes, their bundles, and a copy that takes only the string."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "ticket headline beside the board",
+                "source": "code-board",
+                "emphasis": "lead"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "verification",
+        "emphasis": "normal"
+      },
+      {
+        "type": "cards",
+        "variant": "reward stub cards",
+        "source": "reward-choice",
+        "emphasis": "normal"
+      },
+      {
+        "type": "prose",
+        "source": "redeem-shortcut",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "actions",
+        "source": "return-to-list",
+        "label": "Return to the code list"
+      },
+      {
+        "type": "faq",
+        "source": "code-board",
+        "emphasis": "quiet"
+      },
+      {
+        "type": "tool",
+        "emphasis": "lead",
+        "capability": "reference-query"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/how-to-redeem/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "game-steps",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "source": "game-steps"
+        },
+        {
+          "type": "cards",
+          "variant": "failure stubs",
+          "source": "troubleshooting"
+        },
+        {
+          "type": "prose",
+          "source": "note-the-result"
+        },
+        {
+          "type": "actions",
+          "source": "game-steps",
+          "label": "Find a code to try"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "how-a-row-is-made"
+        },
+        {
+          "type": "prose",
+          "source": "how-a-row-is-made"
+        },
+        {
+          "type": "prose",
+          "source": "left-out-on-purpose"
+        },
+        {
+          "type": "prose",
+          "source": "who-runs-it"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "what-to-write"
+        },
+        {
+          "type": "prose",
+          "source": "what-this-page-cannot-fix"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "reference-query"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "ticket headline beside the board",
+                  "source": "code-board",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "verification",
+          "emphasis": "normal"
+        },
+        {
+          "type": "cards",
+          "variant": "reward stub cards",
+          "source": "reward-choice",
+          "emphasis": "normal"
+        },
+        {
+          "type": "prose",
+          "source": "redeem-shortcut",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "actions",
+          "source": "return-to-list",
+          "label": "Return to the code list"
+        },
+        {
+          "type": "faq",
+          "source": "code-board",
+          "emphasis": "quiet"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "reference-query",
+    "title": "Search published rows",
+    "summary": "Search, filter and rank rows the site already publishes, without a network call.",
+    "operation": "dataset-query",
+    "params": {
+      "source": "code-board",
+      "pageSize": 25,
+      "searchColumns": [
+        "0",
+        "1"
+      ],
+      "statusFilter": true
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Runs entirely in this browser. Nothing is uploaded.",
+    "inputs": [
+      {
+        "id": "query",
+        "kind": "text",
+        "label": "Search"
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "table",
+        "label": "Matching rows"
+      }
+    ],
+    "states": {
+      "idle": "Ready",
+      "working": "Searching",
+      "success": "Matches",
+      "error": "Search failed",
+      "empty": "No matches"
+    },
+    "validation": [],
+    "limits": {},
+    "telemetry": [
+      "reference-query-run"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":false,"requiredCapabilityOperations":[],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "3efeb2e4bbf63880d38aa3577420089941d52af667dcad07e6a16818077e2331",
+  "assetPlan": [
+  {
+    "path": "/images/a-bizarre-run.png",
+    "subject": "Hands holding a phone sideways over a mobile battle",
+    "purpose": "",
+    "alt": "Hands hold a phone sideways, a battle game on the screen",
+    "source": "https://images.pexels.com/photos/4293307/pexels-photo-4293307.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/crop-faceless-man-playing-video-game-on-smartphone-4293307/",
+    "license": "pexels-license",
+    "attribution": "Samer Daboul via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Cropped tight to the hands and phone, set as a narrow strip under the headline, never over the ticket"
+  },
+  {
+    "path": "/images/home-hero.png",
+    "subject": "Pale sculpture of spheres and planes",
+    "purpose": "",
+    "alt": "A pale green sculpture of spheres and planes",
+    "source": "https://images.pexels.com/photos/20209013/pexels-photo-20209013.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-a-sculpture-20209013/",
+    "license": "pexels-license",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "atmospheric-background",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Dimmed hard so it never competes with the ticket"
+  },
+  {
+    "path": "/images/site-atmosphere.png",
+    "subject": "A child matching face-down cards",
+    "purpose": "",
+    "alt": "A child in a green shirt matching cards on a dark table",
+    "source": "https://images.pexels.com/photos/7943507/pexels-photo-7943507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/kid-in-a-green-shirt-playing-a-matching-game-7943507/",
+    "license": "pexels-license",
+    "attribution": "Nicola Barts via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/about/",
+    "sectionId": "how-a-row-is-made",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set as a small figure beside the method, caption under it",
+    "caption": "Matching cards, face down, the way two reports are compared before a row is written."
+  },
+  {
+    "path": "/images/entities/update4.svg",
+    "subject": "UPDATE4",
+    "purpose": "",
+    "alt": "UPDATE4",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "UPDATE4",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/400klikes.svg",
+    "subject": "400KLIKES",
+    "purpose": "",
+    "alt": "400KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "400KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/midweekupdate.svg",
+    "subject": "MIDWEEKUPDATE",
+    "purpose": "",
+    "alt": "MIDWEEKUPDATE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "MIDWEEKUPDATE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/eyequestfix.svg",
+    "subject": "EYEQUESTFIX",
+    "purpose": "",
+    "alt": "EYEQUESTFIX",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "EYEQUESTFIX",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/update3.svg",
+    "subject": "UPDATE3",
+    "purpose": "",
+    "alt": "UPDATE3",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "UPDATE3",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/100kinterested.svg",
+    "subject": "100KINTERESTED",
+    "purpose": "",
+    "alt": "100KINTERESTED",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "100KINTERESTED",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/stage3fix.svg",
+    "subject": "STAGE3FIX",
+    "purpose": "",
+    "alt": "STAGE3FIX",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "STAGE3FIX",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/350klikes.svg",
+    "subject": "350KLIKES",
+    "purpose": "",
+    "alt": "350KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "350KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/qolupd.svg",
+    "subject": "QOLUPD",
+    "purpose": "",
+    "alt": "QOLUPD",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "QOLUPD",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/10mindelay.svg",
+    "subject": "10MINDELAY",
+    "purpose": "",
+    "alt": "10MINDELAY",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "10MINDELAY",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/300klikes.svg",
+    "subject": "300KLIKES",
+    "purpose": "",
+    "alt": "300KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "300KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/250klikes.svg",
+    "subject": "250KLIKES",
+    "purpose": "",
+    "alt": "250KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "250KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/shutdownsorry2.svg",
+    "subject": "SHUTDOWNSORRY2",
+    "purpose": "",
+    "alt": "SHUTDOWNSORRY2",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "SHUTDOWNSORRY2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/shutdownsorry.svg",
+    "subject": "SHUTDOWNSORRY",
+    "purpose": "",
+    "alt": "SHUTDOWNSORRY",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "SHUTDOWNSORRY",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/scarymonsters.svg",
+    "subject": "SCARYMONSTERS",
+    "purpose": "",
+    "alt": "SCARYMONSTERS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "SCARYMONSTERS",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/wired.svg",
+    "subject": "WIRED",
+    "purpose": "",
+    "alt": "WIRED",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "WIRED",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/200klikes.svg",
+    "subject": "200KLIKES",
+    "purpose": "",
+    "alt": "200KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "200KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/supplypackage.svg",
+    "subject": "SUPPLYPACKAGE",
+    "purpose": "",
+    "alt": "SUPPLYPACKAGE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "SUPPLYPACKAGE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/150klikes.svg",
+    "subject": "150KLIKES",
+    "purpose": "",
+    "alt": "150KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "150KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/d4c.svg",
+    "subject": "D4C",
+    "purpose": "",
+    "alt": "D4C",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "D4C",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/release.svg",
+    "subject": "RELEASE",
+    "purpose": "",
+    "alt": "RELEASE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "RELEASE",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/consolefix.svg",
+    "subject": "CONSOLEFIX",
+    "purpose": "",
+    "alt": "CONSOLEFIX",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "CONSOLEFIX",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/100klikes.svg",
+    "subject": "100KLIKES",
+    "purpose": "",
+    "alt": "100KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "100KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/50klikes.svg",
+    "subject": "50KLIKES",
+    "purpose": "",
+    "alt": "50KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "50KLIKES",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/fixedantiteam.svg",
+    "subject": "FIXEDANTITEAM",
+    "purpose": "",
+    "alt": "FIXEDANTITEAM",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "FIXEDANTITEAM",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-update4.svg",
+    "subject": "UPDATE4",
+    "purpose": "",
+    "alt": "UPDATE4",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_update4",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-400klikes.svg",
+    "subject": "400KLIKES",
+    "purpose": "",
+    "alt": "400KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_400klikes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-midweekupdate.svg",
+    "subject": "MIDWEEKUPDATE",
+    "purpose": "",
+    "alt": "MIDWEEKUPDATE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_midweekupdate",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-eyequestfix.svg",
+    "subject": "EYEQUESTFIX",
+    "purpose": "",
+    "alt": "EYEQUESTFIX",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_eyequestfix",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-update3.svg",
+    "subject": "UPDATE3",
+    "purpose": "",
+    "alt": "UPDATE3",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_update3",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-100kinterested.svg",
+    "subject": "100KINTERESTED",
+    "purpose": "",
+    "alt": "100KINTERESTED",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_100kinterested",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-stage3fix.svg",
+    "subject": "STAGE3FIX",
+    "purpose": "",
+    "alt": "STAGE3FIX",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_stage3fix",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-350klikes.svg",
+    "subject": "350KLIKES",
+    "purpose": "",
+    "alt": "350KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_350klikes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-qolupd.svg",
+    "subject": "QOLUPD",
+    "purpose": "",
+    "alt": "QOLUPD",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_qolupd",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-10mindelay.svg",
+    "subject": "10MINDELAY",
+    "purpose": "",
+    "alt": "10MINDELAY",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_10mindelay",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-300klikes.svg",
+    "subject": "300KLIKES",
+    "purpose": "",
+    "alt": "300KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_300klikes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-250klikes.svg",
+    "subject": "250KLIKES",
+    "purpose": "",
+    "alt": "250KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_250klikes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-shutdownsorry2.svg",
+    "subject": "SHUTDOWNSORRY2",
+    "purpose": "",
+    "alt": "SHUTDOWNSORRY2",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_shutdownsorry2",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-shutdownsorry.svg",
+    "subject": "SHUTDOWNSORRY",
+    "purpose": "",
+    "alt": "SHUTDOWNSORRY",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_shutdownsorry",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-scarymonsters.svg",
+    "subject": "SCARYMONSTERS",
+    "purpose": "",
+    "alt": "SCARYMONSTERS",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_scarymonsters",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-wired.svg",
+    "subject": "WIRED",
+    "purpose": "",
+    "alt": "WIRED",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_wired",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-200klikes.svg",
+    "subject": "200KLIKES",
+    "purpose": "",
+    "alt": "200KLIKES",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_200klikes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-supplypackage.svg",
+    "subject": "SUPPLYPACKAGE",
+    "purpose": "",
+    "alt": "SUPPLYPACKAGE",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_supplypackage",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-bloxodes.svg",
+    "subject": "bloxodes",
+    "purpose": "",
+    "alt": "bloxodes",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_bloxodes",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-beebom.svg",
+    "subject": "Beebom",
+    "purpose": "",
+    "alt": "Beebom",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_beebom",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-eurogamer.svg",
+    "subject": "Eurogamer",
+    "purpose": "",
+    "alt": "Eurogamer",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_eurogamer",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-roblox-den.svg",
+    "subject": "Roblox Den",
+    "purpose": "",
+    "alt": "Roblox Den",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_roblox-den",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-ign.svg",
+    "subject": "IGN",
+    "purpose": "",
+    "alt": "IGN",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_ign",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-pocket-tactics.svg",
+    "subject": "Pocket Tactics",
+    "purpose": "",
+    "alt": "Pocket Tactics",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_pocket-tactics",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/rec-pcgamesn.svg",
+    "subject": "PCGamesN",
+    "purpose": "",
+    "alt": "PCGamesN",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "rec_pcgamesn",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#14110e;--surface:#241c16;--text:#f4efe6;--accent:#e2b657;--secondary:#d4537e;--headingFont:'Fraunces',Georgia,serif;--font:'Source Sans 3',sans-serif;}html,body{background:var(--background);color:var(--text);font-family:var(--font);}a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}@media(prefers-reduced-motion:reduce){*{transition:none!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "reference-query"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Fraunces:wght@400;700&display=swap"],
+  "ogImage": "/images/a-bizarre-run.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "List",
+    "links": [
+      {
+        "label": "Codes",
+        "href": "/"
+      },
+      {
+        "label": "How to Redeem",
+        "href": "/how-to-redeem/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Trust",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox or with the people who make A Bizarre Run. A row is a dated public report, not a promise the game will still grant the reward."
+}

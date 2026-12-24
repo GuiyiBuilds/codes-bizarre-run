@@ -1,0 +1,108 @@
+{
+  "title": "Codes Bizarre Run: Privacy Policy",
+  "description": "What Codes Bizarre Run keeps when you use the contact form, how that note is used, and what this privacy policy does not cover.",
+  "h1": "Privacy and Terms",
+  "heroText": "This page is the privacy policy behind the Privacy and Terms link. The use rules are on the [terms of use](/terms/).",
+  "ctas": [
+    {
+      "label": "Open the code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-form-keeps",
+      "title": "What the form keeps",
+      "body": "The site's own backend keeps the message text you submit so the owner can read it. Code rows are public reports, not an account profile.",
+      "items": [
+        {
+          "title": "No game password",
+          "body": "Do not put a Roblox password in the form. A password in a note is not used to enter the game."
+        },
+        {
+          "title": "Optional header sign-in",
+          "body": "A header sign-in with Google is optional. Reading a code does not require it."
+        }
+      ]
+    },
+    {
+      "id": "how-a-note-is-used",
+      "title": "How a note is used",
+      "body": "Codes Bizarre Run is an independent site run by its owner. A kept note is used to check a row or to answer you, and it is not sold.",
+      "items": [
+        {
+          "title": "Deletion",
+          "body": "Ask from the [contact form](/contact/) and name the earlier note you want removed."
+        },
+        {
+          "title": "Other sites",
+          "body": "A link that leaves this site is covered by that site's own rules, not by this policy."
+        }
+      ]
+    },
+    {
+      "id": "outside-this-policy",
+      "title": "Outside this policy",
+      "body": "Once you open Roblox or the game, those services set their own rules. This policy stops at this site.",
+      "items": [
+        {
+          "title": "Cookies",
+          "body": "Cookie details are written only on the [cookie notice](/cookies/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/privacy/#webpage",
+        "url": "https://site.example/privacy/",
+        "name": "Privacy and Terms",
+        "description": "What Codes Bizarre Run keeps when you use the contact form, how that note is used, and what this privacy policy does not cover.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://site.example/privacy/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/privacy/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy and Terms",
+            "item": "https://site.example/privacy/"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

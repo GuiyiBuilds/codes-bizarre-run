@@ -1,0 +1,123 @@
+{
+  "title": "Codes Bizarre Run: About This List",
+  "description": "How Codes Bizarre Run keeps its A Bizarre Run code list, what the list leaves out, and who runs this independent site.",
+  "h1": "About Codes Bizarre Run",
+  "heroText": "This page is for players who want to know how the A Bizarre Run code list is kept before they trust a row mid-session. The rows themselves stay on the code list.",
+  "ctas": [
+    {
+      "label": "Open the code list",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-a-row-is-made",
+      "title": "How a row is made",
+      "body": "Each row is taken from public code reports and carries a last checked date. The row shows the status and the reward fields those reports named.",
+      "items": [
+        {
+          "title": "Reported active and expired codes",
+          "body": "A string other players have reported active is still only a report, so expired codes stay listed and you can skip a string later reports already rejected."
+        },
+        {
+          "title": "Reward text",
+          "body": "Reward text can include Cash and Rokakaka Fruit in the spelling copied onto the row."
+        },
+        {
+          "title": "Where you read it",
+          "body": "You open the list in a browser. It cannot press redeem inside the game; those steps are on [how to redeem a code](/how-to-redeem/)."
+        }
+      ]
+    },
+    {
+      "id": "left-out-on-purpose",
+      "title": "Left out on purpose",
+      "body": "The list leaves these jobs out on purpose. They are not missing buttons on the code page.",
+      "items": [
+        {
+          "title": "Strings with no report",
+          "body": "A code that no public report named is not added to fill space on the list."
+        },
+        {
+          "title": "Same rows for everyone",
+          "body": "Every visitor reads the same public rows. Nothing here is a private code reserved for one person."
+        },
+        {
+          "title": "Not a game support desk",
+          "body": "Bans, lost game logins, and purchases inside Roblox are not handled here."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "Codes Bizarre Run is an independent site run by its owner. It is not affiliated with Roblox or with the people who make A Bizarre Run.",
+      "items": [
+        {
+          "title": "Reach the owner",
+          "body": "Write from the [contact page](/contact/). That page says what a wrong-row note needs."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "@id": "https://site.example/about/#webpage",
+        "url": "https://site.example/about/",
+        "name": "About Codes Bizarre Run",
+        "description": "How Codes Bizarre Run keeps its A Bizarre Run code list, what the list leaves out, and who runs this independent site.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "about": {
+          "@id": "https://site.example/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://site.example/about/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/about/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://site.example/about/"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      }
+    ]
+  },
+  "hero": {
+    "src": "/images/a-bizarre-run.png",
+    "alt": "A player holding a phone during a mobile game session",
+    "caption": "Most players open a code list on a phone between runs.",
+    "credit": "Samer Daboul via Pexels",
+    "sourceUrl": "https://www.pexels.com/photo/crop-faceless-man-playing-video-game-on-smartphone-4293307/"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Codes Bizarre Run",
+  "short_name": "Codes Bizarre Run",
+  "description": "Find reported A Bizarre Run codes, compare rewards and check dates, and learn how to redeem codes in Roblox.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#14110e",
+  "theme_color": "#14110e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T08:32:24.984Z",
+  "assets": {
+    "/images/a-bizarre-run.png": {
+      "path": "/images/a-bizarre-run.png",
+      "width": 1880,
+      "height": 1160,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands hold a smartphone horizontally, displaying a mobile battle game with an armed character, landscape, and Arabic interface text.",
+      "subjectTags": [
+        "smartphone",
+        "hands",
+        "mobile game",
+        "soldier",
+        "arabic ui"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "gallery-media",
+        "section-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T08:32:24.984Z",
+      "sourceEtag": "199dcb9f746da6671b6bd6566b73ef8a"
+    },
+    "/images/home-hero.png": {
+      "path": "/images/home-hero.png",
+      "width": 1880,
+      "height": 1058,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Pale green 3D scene with an abstract sculpture of spheres, cylinders, and planes standing on a pedestal.",
+      "subjectTags": [
+        "abstract sculpture",
+        "3d render",
+        "geometric shapes",
+        "green",
+        "pedestal"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T08:32:24.984Z",
+      "sourceEtag": "2130988b70c239dff98b19c55abbc9f7"
+    },
+    "/images/site-atmosphere.png": {
+      "path": "/images/site-atmosphere.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A young girl in a pale green shirt leans over a dark table covered with face-down square cards, with a pink-cased tablet standing behind them.",
+      "subjectTags": [
+        "child",
+        "memory game",
+        "cards",
+        "tablet",
+        "indoor"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T08:30:27.647Z",
+      "sourceEtag": "9e2e97f99d83c04ea2873d0ec2228bf1"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-09T08:32:24.984Z"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Codes Bizarre Run: Cookie Notice",
+  "description": "Cookies Codes Bizarre Run may set for the code list and the contact form, and what you can still do if your browser blocks them.",
+  "h1": "Cookie Notice",
+  "heroText": "This notice covers cookies this site may set while you read the list or send a form note. It does not cover cookies set by the game.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-the-site-needs",
+      "title": "Cookies the site needs",
+      "body": "A cookie may be set so a form send can finish and so the page does not treat every load as a brand-new visit.",
+      "items": [
+        {
+          "title": "Form send",
+          "body": "It separates one send from another. It is not a game login."
+        },
+        {
+          "title": "Not a game session",
+          "body": "A cookie named on this page is not a Roblox session and cannot redeem a code."
+        }
+      ]
+    },
+    {
+      "id": "blocking-cookies",
+      "title": "Blocking cookies",
+      "body": "Your browser can block cookies. The list can still be read, while the form may fail to finish a send.",
+      "items": [
+        {
+          "title": "Pages this notice covers",
+          "body": "This notice applies to the [A Bizarre Run code list](/) and to the form, not to links that leave the site."
+        }
+      ]
+    },
+    {
+      "id": "who-sets-them",
+      "title": "Who sets them",
+      "body": "Codes Bizarre Run is an independent site run by its owner. Cookies described here are set for this site, not by the game.",
+      "items": [
+        {
+          "title": "Ask about one",
+          "body": "If a cookie notice looks wrong, say which page you were on when you write from the [contact page](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/cookies/#webpage",
+        "url": "https://site.example/cookies/",
+        "name": "Cookie Notice",
+        "description": "Cookies Codes Bizarre Run may set for the code list and the contact form, and what you can still do if your browser blocks them.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://site.example/cookies/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/cookies/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cookie Notice",
+            "item": "https://site.example/cookies/"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

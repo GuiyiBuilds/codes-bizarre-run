@@ -1,0 +1,896 @@
+{
+  "title": "Codes Bizarre Run: Free A Bizarre Run Code List",
+  "description": "Codes Bizarre Run is a free list of Roblox codes. Compare reported rewards, check which codes are disputed, and pick one to try in the game.",
+  "h1": "Codes Bizarre Run",
+  "heroText": "On Codes Bizarre Run, try UPDATE4 or 400KLIKES first. Pick the reward bundle you want, then take the code back to A Bizarre Run. Use the list free without signing up.",
+  "ctas": [
+    {
+      "label": "Find a code to try",
+      "href": "/#code-board",
+      "primary": true
+    },
+    {
+      "label": "See how to redeem",
+      "href": "/how-to-redeem/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "code-board",
+      "title": "Codes and rewards",
+      "body": "Start with the reported active rows. Save disputed codes for a second pass, and use the expired codes to rule out strings you found in an older list.",
+      "table": {
+        "caption": "A Bizarre Run code reports. Last checked: December 9, 2026.",
+        "columns": [
+          "Code",
+          "Reported status",
+          "Reported rewards"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "UPDATE4",
+              "Reported active",
+              "1 Arrow, 2 Roka, 3K Cash"
+            ],
+            "status": "working",
+            "recordKey": "UPDATE4",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "400KLIKES",
+              "Reported active",
+              "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow, 3K Cash"
+            ],
+            "status": "working",
+            "recordKey": "400KLIKES",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "MIDWEEKUPDATE",
+              "Disputed",
+              "2 Arrows, 3 Rokakaka Fruits, 4K Cash"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "MIDWEEKUPDATE",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "EYEQUESTFIX",
+              "Disputed",
+              "5 Arrows, 2 Shiny Arrows, 5 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "EYEQUESTFIX",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "UPDATE3",
+              "Disputed",
+              "2 Arrows, 1 Shiny Arrow, 3 Rokakaka Fruits, 4K Cash"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "UPDATE3",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "100KINTERESTED",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "100KINTERESTED",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "STAGE3FIX",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "STAGE3FIX",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "350KLIKES",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "350KLIKES",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "QOLUPD",
+              "Disputed",
+              "1 Shiny Arrow, 1 Rokakaka Fruit"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "QOLUPD",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "10MINDELAY",
+              "Disputed",
+              "2,000 Cash"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "10MINDELAY",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "300KLIKES",
+              "Disputed",
+              "1 Shiny Arrow"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "300KLIKES",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "250KLIKES",
+              "Disputed",
+              "2 Arrows, 2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "250KLIKES",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "SHUTDOWNSORRY2",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "SHUTDOWNSORRY2",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "SHUTDOWNSORRY",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "SHUTDOWNSORRY",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "SCARYMONSTERS",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "SCARYMONSTERS",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "WIRED",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "WIRED",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "200KLIKES",
+              "Disputed",
+              "2 Rokakaka Fruits"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "200KLIKES",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "SUPPLYPACKAGE",
+              "Disputed",
+              "1 Spin Ticket, 2 Arrows, 2 Roka (Beebom)"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "SUPPLYPACKAGE",
+            "evidenceRefs": [
+              "ev_059",
+              "ev_060"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/"
+          },
+          {
+            "cells": [
+              "150KLIKES",
+              "Single listing",
+              "1 Spin Ticket, 2 Arrows, 2 Roka"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "150KLIKES",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "D4C",
+              "Single listing",
+              "15K Cash, 1 Arrow, 1 Roka"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "D4C",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "RELEASE",
+              "Single listing",
+              "15K Cash"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "RELEASE",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "CONSOLEFIX",
+              "Reported expired",
+              "Not listed"
+            ],
+            "status": "expired",
+            "recordKey": "CONSOLEFIX",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "100KLIKES",
+              "Reported expired",
+              "Not listed"
+            ],
+            "status": "expired",
+            "recordKey": "100KLIKES",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "50KLIKES",
+              "Reported expired",
+              "Not listed"
+            ],
+            "status": "expired",
+            "recordKey": "50KLIKES",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          },
+          {
+            "cells": [
+              "FIXEDANTITEAM",
+              "Reported expired",
+              "Not listed"
+            ],
+            "status": "expired",
+            "recordKey": "FIXEDANTITEAM",
+            "evidenceRefs": [
+              "ev_059"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://beebom.com/a-bizarre-run-codes/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "verification",
+      "title": "What the statuses mean",
+      "body": "Codes Bizarre Run is an independent site run by its owner. The list reflects published reports, not our own in-game tests.",
+      "items": [
+        {
+          "title": "Agreement across guides",
+          "body": "On December 9, 2026, both [Beebom](https://beebom.com/a-bizarre-run-codes/) and [Eurogamer's code guide](https://www.eurogamer.net/a-bizarre-run-codes) listed the two priority codes. Agreement is useful when you have time to try only one."
+        },
+        {
+          "title": "A split worth keeping",
+          "body": "Beebom includes UPDATE3 in its list, while [BloxDaily](https://bloxdaily.com/a-bizarre-run/codes/) shows reports that it worked and reports that it expired, read December 9, 2026. A larger reward bundle doesn't settle that disagreement."
+        },
+        {
+          "title": "Report date versus check date",
+          "body": "The date beside the list tells you when the source was read. It doesn't tell you when a code was released or how long the game will accept it."
+        },
+        {
+          "title": "Check the method",
+          "body": "See [how code reports are checked](/about/) before using a status label to settle a disagreement with another list."
+        }
+      ]
+    },
+    {
+      "id": "reward-choice",
+      "title": "Pick by reward",
+      "body": "Compare bundles by the item you need, rather than by how many items are in the row. For example, if you're after a Heavenly Arrow, a bundle with more plain Arrows doesn't match that goal.",
+      "items": [
+        {
+          "title": "Roka is shorthand",
+          "body": "Beebom writes Roka where Eurogamer writes Rokakaka Fruit for the same priority bundles. The two reports were read December 9, 2026; don't count those names as two rewards."
+        },
+        {
+          "title": "Cash is one part of a bundle",
+          "body": "Compare Cash on its own if that's what you're short on. The two priority bundles tie on Cash, so use the items beside it to break the tie."
+        },
+        {
+          "title": "An omitted item isn't a zero",
+          "body": "Some disputed rows show only part of a bundle. For example, [Beebom lists extra items for older codes](https://beebom.com/a-bizarre-run-codes/) (read December 9, 2026). Treat a missing quantity as unspecified rather than subtracting it from another report."
+        },
+        {
+          "title": "Similar names, separate rows",
+          "body": "100KINTERESTED and 100KLIKES are different strings. Read the whole name before using a status, especially if you remember only the number from a screenshot or a friend's message."
+        }
+      ]
+    },
+    {
+      "id": "redeem-shortcut",
+      "title": "Take a code in-game",
+      "body": "Use Copy code for the row you picked. If the browser blocks clipboard access, select the code text itself and copy it manually.",
+      "items": [
+        {
+          "title": "Keep one code on the clipboard",
+          "body": "Copy the next candidate only after you finish with the first. If you've switched between apps and copied something else, return to the same row before pasting."
+        }
+      ]
+    },
+    {
+      "id": "return-to-list",
+      "title": "Choose your next code",
+      "body": "[Return to the code list](/#code-board)."
+    },
+    {
+      "id": "redeem-codes-directory",
+      "title": "Codes",
+      "body": "",
+      "table": {
+        "columns": [
+          "Name",
+          "status",
+          "rewards",
+          "roblox-den-report",
+          "bloxodes-report"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "UPDATE4",
+              "Active",
+              "1 Arrow, 2 Roka and 3K Cash",
+              "works December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_update4",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "400KLIKES",
+              "Active",
+              "1 Shiny Arrow, 1 Roka, 1 Heavenly Arrow and 3K Cash",
+              "works December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_400klikes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "MIDWEEKUPDATE",
+              "Disputed",
+              "2 Arrows, 3 Rokakaka Fruits and 4K Cash",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_midweekupdate",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "EYEQUESTFIX",
+              "Disputed",
+              "2 Shiny Arrows, 5 Arrows and 5 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_eyequestfix",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "UPDATE3",
+              "Disputed",
+              "1 Shiny Arrow, 2 Arrows, 3 Rokakaka Fruits and 4K Cash",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_update3",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "100KINTERESTED",
+              "Disputed",
+              "2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_100kinterested",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "STAGE3FIX",
+              "Disputed",
+              "2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_stage3fix",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "350KLIKES",
+              "Disputed",
+              "2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_350klikes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "QOLUPD",
+              "Disputed",
+              "1 Shiny Arrow and 1 Rokakaka Fruit",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_qolupd",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "10MINDELAY",
+              "Disputed",
+              "2,000 Cash",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_10mindelay",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "300KLIKES",
+              "Disputed",
+              "1 Shiny Arrow and Cash",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_300klikes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "250KLIKES",
+              "Disputed",
+              "2 Stand Arrows and 2 Rokakaka Fruits",
+              "works December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_250klikes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "SHUTDOWNSORRY2",
+              "Disputed",
+              "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_shutdownsorry2",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "SHUTDOWNSORRY",
+              "Disputed",
+              "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_shutdownsorry",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "SCARYMONSTERS",
+              "Disputed",
+              "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_scarymonsters",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "WIRED",
+              "Disputed",
+              "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_wired",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "200KLIKES",
+              "Disputed",
+              "1 Spin Ticket, 2 Stand Arrows and 2 Rokakaka Fruits",
+              "to check December 9, 2026",
+              "works December 9, 2026"
+            ],
+            "recordKey": "rec_200klikes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "SUPPLYPACKAGE",
+              "Disputed",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_supplypackage",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "bloxodes",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_bloxodes",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "Beebom",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_beebom",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "Eurogamer",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_eurogamer",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "Roblox Den",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_roblox-den",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "IGN",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_ign",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "Pocket Tactics",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_pocket-tactics",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          },
+          {
+            "cells": [
+              "PCGamesN",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "recordKey": "rec_pcgamesn",
+            "evidenceRefs": [
+              "ev_031"
+            ],
+            "sourceUrl": "https://bloxdaily.com/a-bizarre-run/codes/",
+            "observedAt": "2026-12-10T02:54:18.341Z"
+          }
+        ],
+        "lastCheckedAt": "2026-12-10T02:54:18.341Z"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are these codes for every Roblox experience?",
+      "answer": "No. They are for [A Bizarre Run on Roblox](https://www.roblox.com/games/108055619068945/A-Bizarre-Run), whose public game page was read December 9, 2026."
+    },
+    {
+      "question": "Where do the site's privacy rules end?",
+      "answer": "[Privacy and Terms](/privacy/) covers this reference site. Check Roblox's own rules when you leave to play the game."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#organization",
+        "name": "Codes Bizarre Run",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are these codes for every Roblox experience?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. They are for A Bizarre Run on Roblox, whose public game page was read December 9, 2026."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where do the site's privacy rules end?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Privacy and Terms covers this reference site. Check Roblox's own rules when you leave to play the game."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

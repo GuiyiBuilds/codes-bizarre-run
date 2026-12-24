@@ -1,0 +1,111 @@
+{
+  "title": "Codes Bizarre Run: How to Redeem A Bizarre Run Codes",
+  "description": "See how to redeem A Bizarre Run codes in Roblox, find the Codes button after the tutorial, and check the result in-game.",
+  "h1": "How to Redeem A Bizarre Run Codes",
+  "heroText": "A code goes into A Bizarre Run itself, not the Roblox website. Use this walkthrough to get from the opening race to the redemption box and tell a successful claim from a failed one.",
+  "ctas": [
+    {
+      "label": "Find a code to try",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "game-steps",
+      "title": "Redeem in Roblox",
+      "body": "Start from the [A Bizarre Run experience page on Roblox](https://www.roblox.com/games/108055619068945/A-Bizarre-Run), read December 9, 2026. Codes Bizarre Run is an independent site run by its owner.",
+      "steps": [
+        {
+          "title": "Get past the opening prompts",
+          "body": "[Beebom's instructions](https://beebom.com/a-bizarre-run-codes/) say to complete or skip the tutorial; [Eurogamer's walkthrough](https://www.eurogamer.net/a-bizarre-run-codes) describes getting your first Stand and playing the opening race. Both were read December 9, 2026. If you see neither a skip option nor the bottom menu, follow the opening objectives shown in your session."
+        },
+        {
+          "title": "Open Codes",
+          "body": "Once you can see the bottom menu in the game, select **Codes**. The text box belongs to that menu. If you're still on the Roblox experience page, launch the game first rather than looking for the box on the website."
+        },
+        {
+          "title": "Paste the string",
+          "body": "For example, if you chose UPDATE4, the box should contain just `UPDATE4`: no reward text, extra spaces or punctuation. Do not paste a second code after it."
+        },
+        {
+          "title": "Read the result",
+          "body": "Press **Redeem** once and watch for a game confirmation. If you miss it, check whether the relevant item count or Cash balance changed. A browser message saying you copied the code is not a claim result."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When a claim fails",
+      "body": "Read the game's message before changing anything. Check the condition it mentions first, so you don't mistake a blocked claim for an expired code.",
+      "items": [
+        {
+          "title": "The game asks you to like or join",
+          "body": "[Eurogamer's guide](https://www.eurogamer.net/a-bizarre-run-codes), read December 9, 2026, describes an in-game prompt to like the experience and join the developer's group. Follow the prompt you actually see in Roblox; don't assume it's a requirement in every session."
+        },
+        {
+          "title": "The game indicates a previous claim",
+          "body": "Move on to a different code. If you're unsure which Roblox profile is open, check it in the client before comparing balances with a previous session."
+        },
+        {
+          "title": "The game indicates invalid input",
+          "body": "Clear the whole field and compare what you enter against the full code. On a phone, inspect the text after pasting if the keyboard changes the entry or leaves an extra space."
+        },
+        {
+          "title": "The game indicates expiration",
+          "body": "Repeating the same submission won't help. If a published status differs from your result, see [how reported statuses are assigned](/about/) before treating it as a current test."
+        },
+        {
+          "title": "The button gives no clear result",
+          "body": "Wait for the current attempt to finish before entering another code. Keep the two attempts separate so you can tell which one caused any change to your balance or inventory."
+        }
+      ]
+    },
+    {
+      "id": "note-the-result",
+      "title": "Keep useful failure details",
+      "body": "If you're comparing results with a friend, note the exact code, the day you tried it, and the message you saw. A screenshot of the code list alone doesn't show what happened after submission.",
+      "image": {
+        "src": "/images/a-bizarre-run.png",
+        "alt": "Hands holding a phone while playing a game",
+        "credit": "Samer Daboul via Pexels",
+        "sourceUrl": "https://images.pexels.com/photos/4293307/pexels-photo-4293307.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+      }
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "How to Redeem A Bizarre Run Codes",
+        "url": "https://site.example/how-to-redeem/",
+        "author": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Codes Bizarre Run"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Codes Bizarre Run",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "How to Redeem",
+            "item": "https://site.example/how-to-redeem/"
+          }
+        ]
+      }
+    ]
+  }
+}
