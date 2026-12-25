@@ -22,7 +22,7 @@ const STATUS: Record<string, Status> = {
 };
 
 function rowsFromDataset(): Row[] {
-  return data.records.map((record) => {
+  return data.records.filter(({ fields }) => Object.prototype.hasOwnProperty.call(STATUS, fields.status ?? "")).map((record) => {
     const raw = record.fields.status || "";
     return {
       code: record.name,
@@ -68,9 +68,11 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
   }
 
   return (
+    <>
     <div
       className="board"
       id="code-board"
+      data-capability="reference-query" data-operation="dataset-query"
       data-capability-run="reference-query"
       data-tool-output={shown.length ? "ready" : "empty"}
     >
@@ -108,7 +110,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       {shown.length === 0 ? (
         <p className="board-empty">{q ? ui.emptySearch : ui.emptyView}</p>
       ) : (
-        <div className="table-scroll">
+        <div className="table-scroll ss-scroll">
           <table className="codes">
             <caption>
               {caption} Directory last updated: <time dateTime={data.observedAt}>
@@ -166,5 +168,23 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
         </div>
       )}
     </div>
+    <div className="ss-grid">
+    <section className="band" id="code-updates">
+      <h2>What changed since the last check?</h2>
+      <p>We can’t confirm any A Bizarre Run code updates without an earlier list to compare. The source check on <time dateTime="2026-12-09">December 9, 2026</time> and the catalog page edit on <time dateTime="2026-12-10">December 10, 2026</time> don’t tell us when a code started or stopped working.</p>
+      <p>In the <a href="https://bloxdaily.com/a-bizarre-run/codes/">BloxDaily reports</a>, Bloxodes listed <code>UPDATE3</code> and <code>MIDWEEKUPDATE</code> as working on December 9. Eurogamer listed both as expired on December 5. That disagreement is why both are marked Disputed.</p>
+    </section>
+    <section className="band" id="next-code">
+      <h2>Which code should I try next?</h2>
+      <p>For 1 Arrow, 2 Roka and 3K Cash, try <code>UPDATE4</code>. Roblox Den and Bloxodes both reported it working on December 9. If you’ve already used it, compare the rewards for <code>400KLIKES</code> instead.</p>
+      <a href="#redeem-codes-directory" onClick={() => {
+        setStatus("all");
+        setQuery("UPDATE4");
+        setOpen(null);
+        document.getElementById("code-query")?.focus({ preventScroll: true });
+      }}>Search the list for UPDATE4</a>
+    </section>
+    </div>
+    </>
   );
 }
