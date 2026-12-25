@@ -55,6 +55,9 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
     return `${row.code} ${row.rewards} ${row.statusLabel}`.toLowerCase().includes(q);
   });
 
+  // A completed local lookup can legitimately return no matches.
+  const searchState = submitted || q || status !== "all" ? "success" : "idle";
+
   async function copyCode(code: string) {
     try {
       await navigator.clipboard.writeText(code);
@@ -80,8 +83,8 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       id="code-board"
       data-capability="reference-query" data-operation="dataset-query"
       data-capability-run="reference-query"
-      data-jtbd-state={!shown.length ? "empty" : submitted || q || status !== "all" ? "success" : "idle"}
-      data-tool-output={shown.length ? "ready" : "empty"}
+      data-jtbd-state={shown.length ? searchState : "empty"}
+      data-state={searchState}
     >
       <form id="redeem-codes-directory" className="board-controls" role="search" onSubmit={(event) => {
         event.preventDefault();
@@ -119,7 +122,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       <p className="copy-status" role="status" aria-live="polite">
         {copyNote}
       </p>
-      <div data-jtbd-output="results">
+      <div data-jtbd-output="results" data-tool-output={shown.length ? "ready" : "empty"} data-state={searchState}>
         <p role="status" aria-live="polite" className={shown.length ? undefined : "board-empty"}>
           {shown.length
             ? `${submitted ? "Found" : "Showing"} ${shown.length} ${shown.length === 1 ? "code" : "codes"}`
