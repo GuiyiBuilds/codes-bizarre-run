@@ -159,7 +159,7 @@ form[data-shipsite-contact] label { display: grid; gap: 6px; font-weight: 600; }
   .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
   .board-controls, .split, .footer-groups { grid-template-columns: 1fr; }
   .hero-copy h1 { font-size: 1.85rem; }
-  table.codes thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  table.codes thead { position: absolute; width: max-content; white-space: nowrap; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   table.codes, table.codes tbody, table.codes tr, table.codes td, table.codes th { display: block; width: 100%; }
   table.codes tbody tr { padding: 8px 0 4px; margin-bottom: 10px; border-radius: 12px; }
   table.codes tbody tr + tr td, table.codes tbody tr + tr th { border-top: 0; }

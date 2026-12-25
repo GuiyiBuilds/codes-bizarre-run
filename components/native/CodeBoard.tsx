@@ -74,7 +74,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       data-capability-run="reference-query"
       data-tool-output={shown.length ? "ready" : "empty"}
     >
-      <form className="board-controls" role="search" onSubmit={(event) => event.preventDefault()}>
+      <form id="redeem-codes-directory" className="board-controls" role="search" onSubmit={(event) => event.preventDefault()}>
         <label className="find" htmlFor="code-query">
           <span>{ui.searchLabel}</span>
           <input
@@ -110,7 +110,11 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       ) : (
         <div className="table-scroll">
           <table className="codes">
-            <caption>{caption}</caption>
+            <caption>
+              {caption} Directory last updated: <time dateTime={data.observedAt}>
+                {new Date(data.observedAt).toLocaleDateString("en-US", { dateStyle: "long", timeZone: "UTC" })}
+              </time>
+            </caption>
             <thead>
               <tr>
                 <th scope="col">{ui.codeCol}</th>
