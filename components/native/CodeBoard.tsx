@@ -36,8 +36,14 @@ function rowsFromDataset(): Row[] {
 
 export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) {
   const rows = useMemo(rowsFromDataset, []);
-  const [query, setQuery] = useState("");
-  const [status, setStatus] = useState<Filter>("all");
+  const [{ query, status, submitted }, setSearch] = useState({
+    query: "", status: "all" as Filter, submitted: false,
+  });
+
+  function runSearch(query: string, status: Filter, submitted = false) {
+    setSearch({ query, status, submitted });
+  }
+
   const [copied, setCopied] = useState<string | null>(null);
   const [copyNote, setCopyNote] = useState("");
   const [open, setOpen] = useState<string | null>(null);
@@ -74,9 +80,14 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       id="code-board"
       data-capability="reference-query" data-operation="dataset-query"
       data-capability-run="reference-query"
+      data-jtbd-state={!shown.length ? "empty" : submitted || q || status !== "all" ? "success" : "idle"}
       data-tool-output={shown.length ? "ready" : "empty"}
     >
-      <form id="redeem-codes-directory" className="board-controls" role="search" onSubmit={(event) => event.preventDefault()}>
+      <form id="redeem-codes-directory" className="board-controls" role="search" onSubmit={(event) => {
+        event.preventDefault();
+        const fields = new FormData(event.currentTarget);
+        runSearch(String(fields.get("query") ?? ""), fields.get("status") as Filter, true);
+      }}>
         <label className="find" htmlFor="code-query">
           <span>{ui.searchLabel}</span>
           <input
@@ -86,7 +97,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
             value={query}
             placeholder={ui.searchPlaceholder}
             autoComplete="off"
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => runSearch(event.target.value, status)}
           />
         </label>
         <label className="status-pick" htmlFor="code-status">
@@ -95,7 +106,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
             id="code-status"
             name="status"
             value={status}
-            onChange={(event) => setStatus(event.target.value as Filter)}
+            onChange={(event) => runSearch(query, event.target.value as Filter)}
           >
             <option value="all">{ui.filterAll}</option>
             <option value="working">{ui.filterActive}</option>
@@ -103,14 +114,18 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
             <option value="expired">{ui.filterExpired}</option>
           </select>
         </label>
+        <button type="submit" className="btn" data-jtbd-action="run">Search</button>
       </form>
       <p className="copy-status" role="status" aria-live="polite">
         {copyNote}
       </p>
-      {shown.length === 0 ? (
-        <p className="board-empty">{q ? ui.emptySearch : ui.emptyView}</p>
-      ) : (
-        <div className="table-scroll ss-scroll">
+      <div data-jtbd-output="results">
+        <p role="status" aria-live="polite" className={shown.length ? undefined : "board-empty"}>
+          {shown.length
+            ? `${submitted ? "Found" : "Showing"} ${shown.length} ${shown.length === 1 ? "code" : "codes"}`
+            : q ? ui.emptySearch : ui.emptyView}
+        </p>
+        {shown.length > 0 && <div className="table-scroll ss-scroll">
           <table className="codes">
             <caption>
               {caption} Directory last updated: <time dateTime={data.observedAt}>
@@ -165,8 +180,8 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
               })}
             </tbody>
           </table>
-        </div>
-      )}
+        </div>}
+      </div>
     </div>
     <div className="ss-grid">
     <section className="band" id="code-updates">
@@ -178,8 +193,7 @@ export function CodeBoard({ ui, caption }: { ui: UiStrings; caption?: string }) 
       <h2>Which code should I try next?</h2>
       <p>For 1 Arrow, 2 Roka and 3K Cash, try <code>UPDATE4</code>. Roblox Den and Bloxodes both reported it working on December 9. If you’ve already used it, compare the rewards for <code>400KLIKES</code> instead.</p>
       <a href="#redeem-codes-directory" onClick={() => {
-        setStatus("all");
-        setQuery("UPDATE4");
+        runSearch("UPDATE4", "all");
         setOpen(null);
         document.getElementById("code-query")?.focus({ preventScroll: true });
       }}>Search the list for UPDATE4</a>

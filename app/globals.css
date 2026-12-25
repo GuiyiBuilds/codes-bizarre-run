@@ -98,7 +98,9 @@ p { margin: 0 0 0.85em; }
   border-radius: var(--radius);
   padding: 16px;
 }
-.board-controls { display: grid; grid-template-columns: 1.6fr 0.8fr; gap: 12px; }
+.board-controls { display: grid; grid-template-columns: 1.6fr 0.8fr auto; align-items: end; gap: 12px; }
+.board-controls .btn { min-height: 48px; }
+.board-controls :is(input, select) { min-width: 0; border-color: #987b60; }
 .find, .status-pick { display: grid; gap: 6px; font-weight: 600; color: var(--text); }
 input, select, textarea {
   width: 100%; min-height: 48px; padding: 10px 12px; border-radius: 12px;
@@ -119,7 +121,7 @@ table.codes code { font-family: var(--mono); font-size: 1rem; color: var(--accen
 .pill.expired { background: #2a241e; color: var(--expired); }
 .pill.unconfirmed { background: #3a2430; color: #f0b4c8; }
 .actions { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
-.copy-btn { min-width: 112px; }
+.copy-btn { min-width: 112px; border: 1px solid var(--accent); background: transparent; color: var(--accent); }
 .board-empty { color: var(--muted); padding: 18px 4px; }
 .copy-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .band { padding: 28px 0; }
@@ -157,7 +159,9 @@ form[data-shipsite-contact] label { display: grid; gap: 6px; font-weight: 600; }
   :root { --edge: min(1120px, calc(100% - 28px)); }
   .desk-nav { display: none; }
   .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
-  .board-controls, .split, .footer-groups { grid-template-columns: 1fr; }
+  .board-controls { grid-template-columns: minmax(0, 1fr) auto; }
+  .board-controls .find { grid-column: 1 / -1; }
+  .split, .footer-groups { grid-template-columns: 1fr; }
   .hero-copy h1 { font-size: 1.85rem; }
   table.codes thead { position: absolute; width: max-content; white-space: nowrap; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   table.codes, table.codes tbody, table.codes tr, table.codes td, table.codes th { display: block; width: 100%; }
